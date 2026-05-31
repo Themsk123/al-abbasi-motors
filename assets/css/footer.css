@@ -1,0 +1,84 @@
+/* ============================================================
+   AL-ABBASI MOTORS — footer.css
+   ============================================================ */
+
+/* ── FOOTER ──────────────────────────────────────────────── */
+#site-footer {
+  background: var(--black-soft);
+  border-top: 1px solid var(--black-border);
+  padding: 48px 0 32px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--black-border);
+}
+
+/* Logo */
+.footer-logo .logo-name { font-size: 1.3rem; }
+
+/* Footer tagline */
+.footer-tagline {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--white-muted);
+  margin-top: 4px;
+}
+
+/* Footer nav links */
+.footer-links {
+  display: flex;
+  gap: 32px;
+}
+.footer-links a {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white-muted);
+  transition: color 0.3s;
+}
+.footer-links a:hover { color: var(--red-bright); }
+
+/* ── FOOTER BOTTOM ───────────────────────────────────────── */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-copy {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--white-muted);
+}
+.footer-copy span { color: var(--red-bright); }
+
+.footer-made {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.2);
+}
+
+/* ── RED BOTTOM STRIP ────────────────────────────────────── */
+.footer-strip {
+  margin-top: 28px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--red-deep), var(--red), var(--red-bright), var(--red), var(--red-deep));
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .footer-links { flex-wrap: wrap; gap: 20px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+}

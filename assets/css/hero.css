@@ -1,0 +1,277 @@
+/* ============================================================
+   AL-ABBASI MOTORS — hero.css
+   ============================================================ */
+
+/* ── HERO SECTION ────────────────────────────────────────── */
+#hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Background Image */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=1800&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  z-index: 0;
+  transform: scale(1.03);
+  transition: transform 8s ease;
+}
+#hero:hover .hero-bg { transform: scale(1); }
+
+/* Dark gradient overlay */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(10,10,10,0.97) 0%,
+    rgba(10,10,10,0.88) 45%,
+    rgba(10,10,10,0.45) 100%
+  );
+  z-index: 1;
+}
+
+/* Red accent line on left */
+.hero-overlay::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 15%; bottom: 15%;
+  width: 4px;
+  background: linear-gradient(to bottom, transparent, var(--red), transparent);
+}
+
+/* Diagonal pattern */
+.hero-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    -55deg,
+    transparent,
+    transparent 60px,
+    rgba(192,57,43,0.02) 60px,
+    rgba(192,57,43,0.02) 61px
+  );
+  z-index: 0;
+}
+
+/* ── HERO CONTENT ────────────────────────────────────────── */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+  padding-top: 80px; /* header height offset */
+  width: 100%;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(192,57,43,0.12);
+  border: 1px solid rgba(192,57,43,0.35);
+  border-radius: 100px;
+  padding: 7px 16px;
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red-bright);
+  margin-bottom: 28px;
+  animation: fadeSlideUp 0.8s ease both;
+}
+.hero-badge i { font-size: 0.65rem; }
+
+.hero-eyebrow {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--red-bright);
+  margin-bottom: 16px;
+  animation: fadeSlideUp 0.9s ease 0.1s both;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 10vw, 7.5rem);
+  letter-spacing: 0.04em;
+  line-height: 0.95;
+  color: var(--white);
+  margin-bottom: 24px;
+  animation: fadeSlideUp 0.9s ease 0.2s both;
+}
+.hero-title .accent { color: var(--red-bright); }
+.hero-title .outline {
+  -webkit-text-stroke: 2px var(--white-dim);
+  color: transparent;
+}
+
+.hero-desc {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 1.05rem;
+  color: var(--white-muted);
+  max-width: 440px;
+  line-height: 1.75;
+  margin-bottom: 40px;
+  animation: fadeSlideUp 0.9s ease 0.3s both;
+}
+
+/* ── CTA BUTTONS ─────────────────────────────────────────── */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  animation: fadeSlideUp 0.9s ease 0.4s both;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--red);
+  color: var(--white);
+  padding: 16px 32px;
+  border-radius: 4px;
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, transparent 60%);
+}
+.btn-primary:hover {
+  background: var(--red-bright);
+  box-shadow: var(--shadow-red);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--white-dim);
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 16px 8px;
+  border-bottom: 1px solid var(--black-border);
+  transition: color 0.3s, border-color 0.3s;
+}
+.btn-secondary:hover {
+  color: var(--red-bright);
+  border-color: var(--red-bright);
+}
+
+/* ── STATS BAR ───────────────────────────────────────────── */
+.hero-stats {
+  display: flex;
+  gap: 48px;
+  margin-top: 72px;
+  padding-top: 40px;
+  border-top: 1px solid var(--black-border);
+  animation: fadeSlideUp 0.9s ease 0.5s both;
+}
+.stat-item {}
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--white);
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+.stat-number span { color: var(--red-bright); }
+.stat-label {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white-muted);
+  margin-top: 4px;
+}
+
+/* ── SCROLL INDICATOR ────────────────────────────────────── */
+.scroll-indicator {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  animation: fadeSlideUp 1s ease 0.8s both;
+}
+.scroll-indicator span {
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--white-muted);
+}
+.scroll-mouse {
+  width: 22px;
+  height: 36px;
+  border: 2px solid var(--black-border);
+  border-radius: 12px;
+  position: relative;
+}
+.scroll-mouse::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 6px;
+  background: var(--red-bright);
+  border-radius: 2px;
+  animation: scrollDot 1.8s ease infinite;
+}
+
+/* ── ANIMATIONS ──────────────────────────────────────────── */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes scrollDot {
+  0%, 100% { opacity: 1; transform: translateX(-50%) translateY(0); }
+  50%       { opacity: 0; transform: translateX(-50%) translateY(10px); }
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .hero-title { font-size: clamp(3rem, 14vw, 5rem); }
+  .hero-stats { gap: 28px; flex-wrap: wrap; }
+  .hero-bg { background-attachment: scroll; }
+}
+@media (max-width: 480px) {
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .stat-number { font-size: 1.7rem; }
+}

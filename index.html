@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Al-Abbasi Motors — Premium automobile workshop in Jhunjhunu, Rajasthan. Expert car servicing, oil change, AC repair, brake service & more." />
+  <meta name="theme-color" content="#C0392B" />
+  <title>Al-Abbasi Motors</title>
+
+  <!-- Favicon (emoji fallback) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>" />
+
+  <!-- Font Awesome (Icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Modular CSS (order matters) -->
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/header.css" />
+  <link rel="stylesheet" href="assets/css/hero.css" />
+  <link rel="stylesheet" href="assets/css/services.css" />
+  <link rel="stylesheet" href="assets/css/contact.css" />
+  <link rel="stylesheet" href="assets/css/footer.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HEADER
+       ═══════════════════════════════════════════════════════ -->
+  <header id="site-header" role="banner">
+    <div class="header-inner">
+
+      <!-- Logo Block -->
+      <a href="#hero" class="logo-block" aria-label="Al-Abbasi Motors Home">
+        <div class="logo-icon" aria-hidden="true">
+          <i class="fa-solid fa-gear"></i>
+        </div>
+        <div class="logo-text-block">
+          <span class="logo-name">AL-<span>ABBASI</span> MOTORS</span>
+          <span class="logo-owner">Prop. Mohd Shakir</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact">Location</a>
+        <a href="#contact" class="nav-cta" id="hero-call-btn">
+          <i class="fa-solid fa-phone"></i>
+          Call Now
+        </a>
+      </nav>
+
+      <!-- Hamburger (Mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact">Location</a>
+    <a href="#contact" class="mobile-cta">
+      <i class="fa-solid fa-phone"></i> Call Now
+    </a>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Welcome">
+
+    <!-- Background Image -->
+    <div class="hero-bg" role="img" aria-label="Mechanic performing oil service on a car"></div>
+
+    <!-- Overlay -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="hero-content">
+
+      <div class="hero-badge">
+        <i class="fa-solid fa-shield-check"></i>
+        Trusted Auto Workshop — Jhunjhunu
+      </div>
+
+      <span class="hero-eyebrow">Al-Abbasi Motors</span>
+
+      <h1 class="hero-title">
+        YOUR CAR<br>
+        DESERVES<br>
+        <span class="accent">THE BEST</span>
+      </h1>
+
+      <p class="hero-desc">
+        Expert automobile care in Jhunjhunu, Rajasthan. From oil servicing to complete engine repair — precision work, every time.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" id="hero-call-btn" class="btn-primary">
+          <i class="fa-solid fa-phone"></i>
+          Book a Service
+        </a>
+        <a href="#services" class="btn-secondary">
+          View All Services
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Stats -->
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">10<span>+</span></div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">8<span>+</span></div>
+          <div class="stat-label">Services Offered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">500<span>+</span></div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       SERVICES SECTION
+       ═══════════════════════════════════════════════════════ -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="services-header">
+        <div class="services-header-left">
+          <span class="section-label">What We Offer</span>
+          <h2 class="section-title" id="services-title">OUR SERVICES</h2>
+          <p class="section-subtitle">Complete automobile care under one roof. Quality parts, expert hands.</p>
+        </div>
+        <p class="services-header-right">
+          All services performed by trained mechanics using quality spare parts. Call us to check availability.
+        </p>
+      </div>
+
+      <!-- Cards Grid — rendered by JS from data/services.js -->
+      <div class="services-grid" id="services-grid" role="list" aria-label="Available services"></div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       CONTACT + LOCATION SECTION
+       ═══════════════════════════════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+
+      <div class="contact-grid">
+
+        <!-- ── LEFT: Contact ────────────────────────────── -->
+        <div class="contact-info reveal-up">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title" id="contact-title">REACH US</h2>
+          <p class="section-subtitle">
+            Have a question or want to schedule a service? Give us a call or message us on WhatsApp — we're always ready to help.
+          </p>
+
+          <!-- Phone -->
+          <div class="phone-block">
+            <div class="phone-icon-wrap">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="phone-details">
+              <div class="phone-label">Call / WhatsApp</div>
+              <a class="phone-number" data-phone href="tel:+91XXXXXXXXXX" aria-label="Call Al-Abbasi Motors">
+                +91 XXXXX XXXXX
+              </a>
+            </div>
+          </div>
+
+          <!-- WhatsApp Button -->
+          <a href="#" id="whatsapp-btn" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp fa-lg"></i>
+            Chat on WhatsApp
+          </a>
+
+          <!-- Hours -->
+          <div class="hours-block">
+            <div class="hours-title">
+              <i class="fa-regular fa-clock"></i>
+              Working Hours
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Mon – Sat</span>
+              <span class="hours-time" id="hours-weekdays">
+                9:00 AM – 8:00 PM
+                <span class="hours-open" title="Open Today" aria-label="Open Today"></span>
+              </span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">Sunday</span>
+              <span class="hours-time" id="hours-sunday">10:00 AM – 4:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── RIGHT: Location ──────────────────────────── -->
+        <div class="location-block reveal-up">
+          <span class="section-label">Find Us</span>
+          <h2 class="section-title">LOCATION</h2>
+
+          <!-- Address Card -->
+          <div class="address-card">
+            <div class="address-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="address-line1" id="address-line1">Near [Landmark]</div>
+            <div class="address-line2" id="address-line2">
+              Jhunjhunu, Rajasthan – 333001
+            </div>
+            <div class="address-city">Jhunjhunu, Rajasthan, India</div>
+          </div>
+
+          <!-- Google Maps Button -->
+          <a href="#" id="maps-btn" class="maps-btn" target="_blank" rel="noopener" aria-label="Open location in Google Maps">
+            <div class="maps-btn-left">
+              <div class="maps-btn-icon">
+                <i class="fa-brands fa-google"></i>
+              </div>
+              <div class="maps-btn-text">
+                <span class="maps-btn-main">Open in Google Maps</span>
+                <span class="maps-btn-sub">Get turn-by-turn directions</span>
+              </div>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square maps-btn-arrow"></i>
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════ -->
+  <footer id="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-inner">
+        <!-- Footer Logo -->
+        <div class="footer-brand">
+          <div class="logo-block">
+            <div class="logo-icon" aria-hidden="true">
+              <i class="fa-solid fa-gear"></i>
+            </div>
+            <div class="logo-text-block">
+              <span class="logo-name">AL-<span>ABBASI</span> MOTORS</span>
+              <span class="logo-owner">Prop. Mohd Shakir</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Precision Engineering. Trusted Care. — Jhunjhunu</p>
+        </div>
+
+        <!-- Footer Links -->
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact">Location</a>
+        </nav>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="footer-year"></span> Al-Abbasi Motors. All rights reserved. <span>Jhunjhunu, Rajasthan.</span>
+        </p>
+        <p class="footer-made">Built with ❤️ for Al-Abbasi Motors</p>
+      </div>
+
+    </div>
+    <div class="footer-strip"></div>
+  </footer>
+
+
+  <!-- ── SCRIPTS ─────────────────────────────────────────── -->
+  <!-- Data file first (services & workshop info) -->
+  <script src="data/services.js"></script>
+  <!-- Main interactions -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Footer year auto-update -->
+  <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
