@@ -8,8 +8,8 @@ const WORKSHOP_INFO = {
   name: "Al-Abbasi Motors",
   tagline: "Precision Engineering. Trusted Care.",
   owner: "Proprietor: MOHD SHAKIR",
-  phone: "+91 9694348496",       // <-- Apna number yahan daalo
-  whatsapp: "919694348496",        // <-- WhatsApp number (country code ke saath, no spaces)
+  phone: "+91 8890656876",       // <-- Apna number yahan daalo
+  whatsapp: "918890656876",        // <-- WhatsApp number (country code ke saath, no spaces)
   email: "themsk219@gmail.com",                        // optional
   address: {
     line1: "Khaitaan Hospital ke peechhe Road No. 2 Kabadi market",       // <-- Apna address daalo
