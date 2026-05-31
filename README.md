@@ -1,9 +1,14 @@
-# Al-Abbasi Motors — Website Guide
+# Auto Garage Pro — Website Guide
+
+Welcome! This guide will help you update and manage your website easily.
+No coding experience needed — just follow the sections below.
+
+---
 
 ## 📁 Folder Structure
 
-```
-al-abbasi-motors/
+```bash
+auto-garage-pro/
 │
 ├── index.html              ← Main website file (structure)
 │
@@ -19,94 +24,250 @@ al-abbasi-motors/
 │   ├── js/
 │   │   └── main.js         ← Website interactions
 │   │
-│   └── images/             ← Apni images yahan rakhein
+│   └── images/             ← Add your own images here
 │
 └── data/
-    └── services.js         ← ⭐ SIRF YAHAN services update karein
+    └── services.js         ← ⭐ Update services only here
 ```
 
 ---
 
-## ✏️ Common Changes (Sirf inhe touch karein)
+# ✏️ Common Updates
 
-### 1. Phone Number Change Karna
-`data/services.js` file kholo → `WORKSHOP_INFO` mein:
-```js
-phone: "+91 98765 43210",
-whatsapp: "9198765432210",  // country code ke saath, no spaces
+## 1. Change Phone Number
+
+Open:
+
+```bash
+data/services.js
 ```
 
-### 2. Naya Service Add Karna
-`data/services.js` file → `SERVICES` array mein naya object add karo:
+Inside `WORKSHOP_INFO`:
+
+```js
+phone: "+1 (555) 123-4567",
+whatsapp: "15551234567",
+```
+
+**Important:**
+WhatsApp number must include country code and no spaces.
+
+Example:
+
+✅ `15551234567`
+❌ `+1 555 123 4567`
+
+---
+
+## 2. Add a New Service
+
+Open:
+
+```bash
+data/services.js
+```
+
+Find the `SERVICES` array and add:
+
 ```js
 {
   id: 9,
-  icon: "fa-car",           // Font Awesome icon name
-  title: "Naya Service",
-  description: "Service ki description yahan.",
-  badge: ""                 // "" = koi badge nahi, "New" ya "Popular" likh sakte ho
+  icon: "fa-car",
+  title: "Wheel Alignment",
+  description: "Professional wheel alignment and balancing service.",
+  badge: ""
 }
 ```
-Available icons dekho: https://fontawesome.com/icons
 
-### 3. Address / Google Maps Update Karna
-`data/services.js` → `WORKSHOP_INFO.address`:
+Optional badge examples:
+
+```js
+badge: "New"
+badge: "Popular"
+badge: ""
+```
+
+Available icons:
+https://fontawesome.com/icons
+
+---
+
+## 3. Update Address / Google Maps
+
+Open:
+
+```bash
+data/services.js
+```
+
+Update:
+
 ```js
 address: {
-  line1: "Shop No. 5, Main Bazar",
-  line2: "Jhunjhunu, Rajasthan – 333001",
-  googleMapsUrl: "https://maps.google.com/?q=YOUR_EXACT_LOCATION"
+  line1: "123 Main Street",
+  line2: "Downtown City, State 00000",
+  googleMapsUrl: "https://maps.google.com/?q=YOUR_LOCATION"
 }
 ```
-Google Maps mein apni location dhundo → Share → Copy link → yahan paste karo
 
-### 4. Color Theme Change Karna
-`assets/css/main.css` → `:root` section:
-```css
---red:        #C0392B;   /* Main brand color */
---red-bright: #E74C3C;   /* Hover/accent color */
+How:
+
+1. Open Google Maps
+2. Search your location
+3. Click **Share**
+4. Copy link
+5. Paste inside `googleMapsUrl`
+
+---
+
+## 4. Change Website Colors
+
+Open:
+
+```bash
+assets/css/main.css
 ```
 
-### 5. Working Hours Update Karna
-`data/services.js` → `WORKSHOP_INFO.hours`:
+Find `:root`
+
+Example:
+
+```css
+--red:        #C0392B;
+--red-bright: #E74C3C;
+```
+
+You can replace these with your own brand colors.
+
+Example:
+
+Blue:
+
+```css
+--red:        #1565C0;
+--red-bright: #1E88E5;
+```
+
+Green:
+
+```css
+--red:        #2E7D32;
+--red-bright: #43A047;
+```
+
+---
+
+## 5. Update Working Hours
+
+Open:
+
+```js
+data/services.js
+```
+
+Edit:
+
 ```js
 hours: {
-  weekdays: "Mon – Sat: 9:00 AM – 8:00 PM",
-  sunday: "Sun: 10:00 AM – 4:00 PM"
+  weekdays: "Mon – Sat: 9:00 AM – 7:00 PM",
+  sunday: "Sun: Closed"
 }
 ```
 
 ---
 
-## 🚀 GitHub Pages pe Free Hosting
+# 🚀 Free Hosting with GitHub Pages
 
-### Step 1: GitHub Account
-1. `github.com` pe jao
-2. Sign Up karo (free)
+## Step 1 — Create GitHub Account
 
-### Step 2: New Repository Banao
-1. GitHub pe **"New repository"** click karo
-2. Name: `al-abbasi-motors` (ya kuch bhi)
-3. Public rakho
-4. Create Repository click karo
+Go to:
 
-### Step 3: Files Upload Karo
-1. Repository mein **"uploading an existing file"** click karo
-2. Saari files drag-and-drop karo (folder structure same rakho)
-3. "Commit changes" click karo
+github.com
 
-### Step 4: GitHub Pages ON Karo
-1. Repository → **Settings** tab
-2. Left sidebar → **Pages**
-3. Source: **"Deploy from a branch"**
-4. Branch: **main** → folder: **/ (root)**
-5. **Save** click karo
-
-### Step 5: Website Live! 🎉
-2-3 minute mein aapki website live ho jayegi:
-`https://yourusername.github.io/al-abbasi-motors`
+Sign up for free.
 
 ---
 
-## 📞 Help chahiye?
-Koi bhi change karna ho ya kuch samajh nahi aaya to batao!
+## Step 2 — Create Repository
+
+1. Click **New repository**
+2. Name it:
+
+```bash
+auto-garage-pro
+```
+
+3. Set it to **Public**
+4. Click **Create repository**
+
+---
+
+## Step 3 — Upload Website Files
+
+1. Open repository
+2. Click:
+
+**uploading an existing file**
+
+3. Drag and drop all project files
+4. Keep folder structure same
+5. Click:
+
+**Commit changes**
+
+---
+
+## Step 4 — Enable GitHub Pages
+
+1. Open repository
+2. Go to **Settings**
+3. Left sidebar → **Pages**
+4. Source:
+
+**Deploy from a branch**
+
+5. Branch:
+
+```bash
+main
+```
+
+Folder:
+
+```bash
+/ (root)
+```
+
+6. Click **Save**
+
+---
+
+## Step 5 — Website is Live 🎉
+
+After 2–3 minutes:
+
+```bash
+https://yourusername.github.io/auto-garage-pro
+```
+
+---
+
+# 📌 Notes
+
+* Keep folder names unchanged
+* Only update files mentioned above
+* Add your images inside:
+
+```bash
+assets/images/
+```
+
+* Backup files before big changes
+
+---
+
+# 📞 Need Help?
+
+If you want extra sections added later (gallery, testimonials, booking form, etc.), feel free to update the project anytime.
+
+Thanks for using this template 🚗
